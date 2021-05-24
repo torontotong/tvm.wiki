@@ -19,7 +19,7 @@ Ubuntu Linux 18.4 is recommended
 2. chmod +x llvm.sh
 3. sudo ./llvm.sh 12
 
-# Install Tools For VTA simulator and Chisel
+## Install Tools For VTA simulator and Chisel
 1. Add ‘sbt’ to package manager Of Ubuntu 18.4
 2. echo "deb https://repo.scala-sbt.org/scalasbt/debian all main" | sudo tee /etc/apt/sources.list.d/sbt.list 
 3. echo "deb https://repo.scala-sbt.org/scalasbt/debian /" | sudo tee /etc/apt/sources.list.d/sbt_old.list
@@ -28,11 +28,11 @@ Ubuntu Linux 18.4 is recommended
 6. sudo apt-get install sbt
 7. sudo apt install verilator
 
-# Pull Source Code From GitHub
+## Pull Source Code From GitHub
 ### Run below command to pull tcm source code to your host PC:
 * git clone --recursive https://github.com/apache/tvm tvm
 
-# How To Build TVM
+## How To Build TVM
 ### Below are TVM building process
 1. cd “tvm_root” folder
 2. mkdir build
@@ -45,7 +45,7 @@ Ubuntu Linux 18.4 is recommended
 9. Make –jn (at here,n is CPU core/thread number) 
 10. sudo make install
 
-# Build VTA Simulator
+## Build VTA Simulator
 ### Build TVM Simulator TSIM
 1. Modify /Root of tvm/3rdparty/vta-hw/apps/tsim_example/CMakeLists.txt file. 
 2. Change below part from -std=c++11 to -std=c++14 at line 34.
@@ -59,3 +59,9 @@ Ubuntu Linux 18.4 is recommended
 * Run ‘make’
 ### Chisek3 Backend
 * Run ‘make run_chisel’
+
+## Run TVM with VTA Simulator Demo
+1. export TVM_PATH=/path to tvm
+2. export PYTHONPATH=$TVM_PATH/python:$PYTHONPATH: =$TVM_PATH/vta/python
+3. export LDLIBRARYPATH=/usr/local/lib 
+4. python tvm_root/vta/tests/python/integration/test_benchmark_topi_conv2d.py
