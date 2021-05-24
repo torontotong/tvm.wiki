@@ -48,17 +48,17 @@ Ubuntu Linux 18.4 is recommended
 ## Build VTA Simulator
 ### Build TVM Simulator TSIM
 1. Modify /Root of tvm/3rdparty/vta-hw/apps/tsim_example/CMakeLists.txt file. 
-2. Change below part from -std=c++11 to -std=c++14 at line 34.
-3. set(CMAKE_CXX_FLAGS "-O2 -Wall –fPIC -fvisibility=hidden -std=c++14")
+2. Change below configuration from -std=c++11 to -std=c++14 at line 34.
+* set(CMAKE_CXX_FLAGS "-O2 -Wall –fPIC -fvisibility=hidden -std=c++14")
 ### Make TVM TSIM examples
 * Go to tvm_root/3rdparty/vta-hw/apps/tsim_example, run below commands
 1. export TVM_PATH=“path_to_tvm”
 2. export VTA_HW_PATH=$TVM_PATH/3rdparty/vta-hw
 3. cp $VTA_HW_PATH/config/tsim_sample.json $VTA_HW_PATH/config/vta_config.josn
-### Verilog backend
-* Run ‘make’
-### Chisek3 Backend
-* Run ‘make run_chisel’
+### Use Verilog backend
+* make
+### Use Chisek3 Backend
+* make run_chisel
 
 ## Run TVM with VTA Simulator Demo
 1. export TVM_PATH=/path to tvm
