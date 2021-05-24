@@ -51,10 +51,10 @@ Ubuntu Linux 18.4 is recommended
 2. Change below part from -std=c++11 to -std=c++14 at line 34.
 3. set(CMAKE_CXX_FLAGS "-O2 -Wall –fPIC -fvisibility=hidden -std=c++14")
 ### Make TVM TSIM examples
-1. Go to tvm_root/3rdparty/vta-hw/apps/tsim_example
-2. Run ‘export TVM_PATH=“path_to_tvm” ’
-3. Run ‘export VTA_HW_PATH=$TVM_PATH/3rdparty/vta-hw ’
-4. cp $VTA_HW_PATH/config/tsim_sample.json $VTA_HW_PATH/config/vta_config.josn
+* Go to tvm_root/3rdparty/vta-hw/apps/tsim_example, run below commands
+1. export TVM_PATH=“path_to_tvm”
+2. export VTA_HW_PATH=$TVM_PATH/3rdparty/vta-hw
+3. cp $VTA_HW_PATH/config/tsim_sample.json $VTA_HW_PATH/config/vta_config.josn
 ### Verilog backend
 * Run ‘make’
 ### Chisek3 Backend
