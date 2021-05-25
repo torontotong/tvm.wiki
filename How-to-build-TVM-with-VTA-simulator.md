@@ -55,10 +55,10 @@ Ubuntu Linux 18.4 is recommended
 1. export TVM_PATH=“path_to_tvm”
 2. export VTA_HW_PATH=$TVM_PATH/3rdparty/vta-hw
 3. cp $VTA_HW_PATH/config/tsim_sample.json $VTA_HW_PATH/config/vta_config.josn
-### Use Verilog backend
-* make
-### Use Chisek3 Backend
-* make run_chisel
+4. If use Verilog backend
+* run command "make"
+5. If use Chisek3 Backend
+* run command "make run_chisel"
 
 ## Run TVM with VTA Simulator Demo
 1. export TVM_PATH=/path to tvm
